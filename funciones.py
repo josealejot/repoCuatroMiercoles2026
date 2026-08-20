@@ -1,4 +1,6 @@
-def registar_empleados(numero_empleados):
+import random
+
+def registrar_empleados(numero_empleados):
     empleados=[]
     for i in range(numero_empleados):
         empleado={
